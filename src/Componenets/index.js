@@ -1,0 +1,9 @@
+export { default as ComponenetHeader } from "./Header/ComponenetHeader";
+export { default as Categoryies } from "./Category/Categoryies";
+export { default as CaringComponenet } from "./CaringComponenet/CaringComponenet";
+export { default as ContactForm } from "./ContactForm/ContactForm";
+export { default as GetInTouch } from "./GetInTouch/GetInTouch";
+export { default as Footer } from "./Footer/Footer";
+export { default as Testimonial } from "./Testimonial/Testimonial";
+export { default as TrustedCare } from "./TrustedCare/TrustedCare";
+export { default as doctorOne } from "./doctorOne/DoctorOne";
